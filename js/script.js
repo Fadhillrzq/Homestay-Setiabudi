@@ -13,3 +13,8 @@ document.addEventListener('click', function(e) {
         navbarNav.classList.remove('active');
     }
 });
+
+// Tutup menu setelah salah satu link diklik
+navbarNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => navbarNav.classList.remove('active'));
+});
