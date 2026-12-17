@@ -467,23 +467,3 @@ body {
         padding: 2rem 7%;
     }
 }
-
-
-/* Tampilan laptop tetap sama saat di-zoom */
-
-@media (min-width: 759px) {
-    html {
-        font-size: 0.8785vw;
-    }
-    .hero {
-        background-size: 36.6vw 46.9vw, cover;
-    }
-    .navbar .navbar-extra {
-        display: none;
-    }
-    .menu .row .room-card img {
-        width: 20.8rem;
-        height: 16.7rem;
-        border-radius: 4.2rem;
-    }
-}
