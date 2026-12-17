@@ -432,13 +432,6 @@ footer .credit a {
 
 /* baground layer 2 hp */
 
-.hero {
-    background-image: url("../img/header-bg.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
 @media (max-width: 758px) {
     .hero {
         background-image: url("../img/td-bg.jpg");
