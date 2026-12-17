@@ -376,17 +376,3 @@ footer .credit a {
     font-size: 55%;
   }
 }
-
-/* Perbaikan tampilan HP */
-html,
-body {
-  overflow-x: hidden;
-}
-@media (max-width: 758px) {
-  .about .row .content p,
-  .menu p,
-  .contact p {
-    font-weight: 300;
-    color: #ddd;
-  }
-}
